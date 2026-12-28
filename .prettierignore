@@ -1,0 +1,5 @@
+node_modules/
+dist/
+coverage/
+pnpm-lock.yaml
+shopmind-day1-antigravity-setup.md
